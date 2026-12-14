@@ -4,7 +4,7 @@
 
 <p align="center">Independent AI builder. Agents, automations and open-source skills.</p>
 
-<p align="center">rest.digital &nbsp;·&nbsp; <a href="https://restdigital.github.io/rest/">live version</a> &nbsp;·&nbsp; <a href="https://x.com/restdigitalx">@restdigitalx</a> &nbsp;·&nbsp; <a href="https://discord.gg/TnNQnZAJxT">Discord</a></p>
+<p align="center"><a href="https://restdigital.github.io/rest/">live version</a> &nbsp;·&nbsp; <a href="https://x.com/restdigitalx">@restdigitalx</a> &nbsp;·&nbsp; <a href="https://discord.gg/TnNQnZAJxT">Discord</a></p>
 
 <p align="center">
   <img src="assets/re-code.svg" width="408" alt="RE code: Coding agents in one window, built on T3 Code.">&nbsp;
